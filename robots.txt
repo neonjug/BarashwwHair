@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://barashw.ru/sitemap.xml
